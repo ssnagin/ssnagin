@@ -16,6 +16,6 @@
 
 </div>
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ssnagin&theme=github-compact)](https://github.com/ssnagin/github-readme-activity-graph)
+<h2 align="center"><b><a href="https://github.com/SE-Itmo-Labs/">Лабы тут</a></b></h2>
 
 ![](https://komarev.com/ghpvc/?username=ssnagin&color=blueviolet)
